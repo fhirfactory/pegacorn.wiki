@@ -1,1 +1,1 @@
-Welcome to the pegacorn wiki!
+Welcome to the _DRICATS_ wiki!
